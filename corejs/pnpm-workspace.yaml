@@ -19,8 +19,3 @@ overrides:
   postcss-selector-parser@<6.1.6: 6.1.6
   flatted@<3.4.2: 3.4.2
   picomatch@<2.3.2: 2.3.2
-  '@vue/shared': 3.5.42
-  '@vue/server-renderer': 3.5.42
-  '@vue/compiler-core': 3.5.42
-  '@vue/compiler-dom': 3.5.42
-  '@vue/compiler-ssr': 3.5.42
